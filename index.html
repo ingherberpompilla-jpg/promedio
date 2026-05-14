@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calcular promedio</title>
+</head>
+
+<body>
+ 
+
+  function calcularpromedio(){
+
+    //notas
+    let nota1 = parseFloat(document.getElementById("n1").value);
+    let nota2 = parseFloat(document.getElementById("n2").value);
+    let nota3 = parseFloat(document.getElementById("n3").value);
+    let nota4 = parseFloat(document.getElementById("n4").value);
+    let nota5 = parseFloat(document.getElementById("n5").value);
+
+    let promedio = (nota1 + nota2 + nota3 + nota4 + nota5)/5;
+
+    let mensaje ="";
+
+    // evaluar
+    if(promedio <= 20){
+        mensaje = "Excelente";
+    }
+    else if (promedio >=18){
+        mensaje = "Bueno";
+    }
+    else if(promedio >= 15){
+        mensaje = "regular";
+    }
+    else{
+        mensaje = "Malo"
+    }
+
+    //resultado
+    document.getElementById("resultado").innerHTML = "promedio: " + promedio.toFixed(2)+ "<br>" + "resultado:" + mensaje;
+
+}
+</body>
+</html>
